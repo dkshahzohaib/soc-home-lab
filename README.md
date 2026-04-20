@@ -1,2 +1,13 @@
-# soc-home-lab
-Developed a SOC home lab with Kali Linux and Windows to simulate attacks, detect threats, and document incident response.
+# 🛡️ SOC Home Lab
+
+## Overview
+This project demonstrates a home SOC lab using Kali Linux and Windows.
+
+## Objective
+- Simulate attacks
+- Analyze logs
+- Understand detection
+
+## Tools
+- Kali Linux
+- Windows 10
